@@ -1,0 +1,155 @@
+
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#f4f6f9;
+}
+
+/* MENU */
+.sidebar {
+  width:220px;
+  height:100vh;
+  position:fixed;
+  background:#1f2933;
+  color:white;
+  padding:20px;
+  box-sizing: border-box;
+}
+
+.sidebar h2 {
+  font-size:18px;
+  margin-bottom:15px;
+}
+
+.sidebar a {
+  display:block;
+  color:#cbd5e1;
+  text-decoration:none;
+  padding:8px;
+  border-radius:4px;
+}
+
+.sidebar a:hover {
+  background:#374151;
+  color:white;
+}
+
+/* CONTENIDO */
+.main {
+  margin-left:220px;
+  padding:30px;
+  display: flex;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.section {
+  background:white;
+  padding:25px;
+  width:100%;
+  max-width:1200px;
+  border-radius:6px;
+  margin-bottom:25px;
+  display:none;
+  box-sizing: border-box;
+}
+
+/* FORMULARIOS */
+input, select {
+  width:100%;
+  padding:8px;
+  margin-top:6px;
+  margin-bottom:10px;
+  box-sizing: border-box;
+}
+
+/* BOTONES */
+.btn {
+  width:180px;
+  padding:10px;
+  font-size:14px;
+  background:#2563eb;
+  color:white;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.btn:hover {
+  background:#1e40af;
+}
+
+/* TABLAS */
+table {
+  width:100%;
+  border-collapse:collapse;
+  margin-top:15px;
+}
+
+th, td {
+  border:1px solid #ccc;
+  padding:6px;
+  vertical-align:top;
+}
+
+/* TEXTOS */
+small {
+  color:#555;
+}
+
+.msg {
+  font-weight:bold;
+}
+
+/* Mostrar solo la sección de Asiento Diario al cargar */
+#asiento {
+  display: block;
+}
+/* ===== DASHBOARD ===== */
+
+.dashboard {
+  width: 100%;
+  max-width: 1200px;
+}
+
+.dashboard h1 {
+  font-size: 28px;
+  margin-bottom: 5px;
+  color: #1f2933;
+}
+
+.dashboard p {
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+/* Tarjetas */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.card h3 {
+  font-size: 16px;
+  color: #2563eb;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #374151;
+}
